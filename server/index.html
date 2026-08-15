@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="서비스 요구사항을 도메인·데이터 모델·API 계약으로 구체화하고 외부 연동과 배포까지 연결하는 최세훈의 Server Developer 포트폴리오입니다.">
+  <meta name="theme-color" content="#f5f6f2">
+  <link rel="canonical" href="https://csh0924.github.io/portfolio/server/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="Choi Se Hoon Server Developer Portfolio">
+  <meta property="og:title" content="최세훈 | Server Developer · Java / Spring Boot">
+  <meta property="og:description" content="Domain Modeling, REST API, Data Flow, External Integration과 Container Deployment 경험을 소개합니다.">
+  <meta property="og:url" content="https://csh0924.github.io/portfolio/server/">
+  <meta property="og:image" content="https://csh0924.github.io/portfolio/assets/projects/itinera/itinera-cover.jpg">
+  <meta property="og:image:alt" content="Spring Boot 기반 여행 추천 서비스 Itinera 화면">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>최세훈 | Server Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20260815-3">
+  <link rel="stylesheet" href="../commerce/commerce.css?v=20260815-3">
+  <link rel="stylesheet" href="./server.css?v=20260815-1">
+  <script src="./server.js?v=20260815-1" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "최세훈",
+    "alternateName": "Choi Se Hoon",
+    "url": "https://csh0924.github.io/portfolio/server/",
+    "email": "mailto:csh000924@gmail.com",
+    "sameAs": ["https://github.com/csh0924"],
+    "jobTitle": "Server Developer",
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "숭실대학교"},
+    "knowsAbout": [
+      "Java", "Spring Boot", "REST API", "Domain Modeling", "Data Modeling",
+      "External API Integration", "Docker", "Kubernetes", "Cloud Deployment"
+    ]
+  }
+  </script>
+</head>
+<body class="commerce-page server-page">
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header commerce-header">
+    <div class="wordmark"><span>최세훈</span><small>Server Developer · Java / Spring Boot</small></div>
+  </header>
+
+  <main id="main">
+    <section class="hero commerce-hero server-hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span>SERVER ENGINEERING / 2026</span><span>OPEN TO OPPORTUNITIES</span></p>
+        <h1 id="hero-title">Design the Domain.<br><em>Build the Service.</em></h1>
+        <div class="hero-summaries">
+          <div class="hero-summary-item">
+            <span class="hero-summary-label">DOMAIN &amp; DATA</span>
+            <p class="hero-intro">서비스 요구사항을 기능과 데이터 흐름으로 분해하고,<br>관계형 Schema와 책임이 분명한 Domain으로 구체화합니다.</p>
+          </div>
+          <div class="hero-summary-item">
+            <span class="hero-summary-label">API CONTRACT &amp; INTEGRATION</span>
+            <p class="hero-path">DTO·JSON·Endpoint와 실패 응답을 먼저 정의하고,<br>클라이언트·AI 서버·외부 API를 독립적인 Interface로 연결합니다.</p>
+          </div>
+          <div class="hero-summary-item">
+            <span class="hero-summary-label">OPERATION-AWARE ARCHITECTURE</span>
+            <p class="hero-path">반복 호출·Latency·실패 지점을 고려해 조회 우선순위와 저장 책임을 설계하고,<br>Docker·Cloud 배포와 Log 확인까지 서비스 흐름을 확장합니다.</p>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a class="inline-link" href="mailto:csh000924@gmail.com">Email ↗</a>
+          <a class="inline-link" href="https://github.com/csh0924" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual commerce-visual server-visual" aria-label="요구사항이 도메인과 데이터, API 계약을 거쳐 배포 가능한 서비스로 연결되는 흐름">
+        <div class="visual-grid"></div>
+        <span class="focus-corner corner-a"></span><span class="focus-corner corner-b"></span>
+        <span class="focus-corner corner-c"></span><span class="focus-corner corner-d"></span>
+        <div class="scan-line"></div>
+        <div class="commerce-signal signal-text"><span>01</span><strong>DOMAIN</strong><small>Requirement · Entity</small></div>
+        <div class="commerce-signal signal-image"><span>02</span><strong>DATA</strong><small>Schema · Query</small></div>
+        <div class="commerce-signal signal-data"><span>03</span><strong>CONTRACT</strong><small>DTO · REST API</small></div>
+        <div class="commerce-hub"><span>04 / SERVICE</span><strong>DEPLOY</strong><small>Cloud · Container</small></div>
+        <p class="visual-caption">DOMAIN → API → OPERATION <span>● CONNECTED</span></p>
+      </div>
+    </section>
+
+    <section class="portfolio-tabbar" aria-label="Server Developer 포트폴리오 콘텐츠 선택">
+      <div class="portfolio-tabs" role="tablist" aria-label="포트폴리오 섹션">
+        <button class="portfolio-tab is-active" id="tab-work" type="button" role="tab" aria-selected="true" aria-controls="work" data-tab-target="work">
+          <span>01</span><strong>Server Projects</strong>
+        </button>
+        <button class="portfolio-tab" id="tab-approach" type="button" role="tab" aria-selected="false" aria-controls="approach" data-tab-target="approach" tabindex="-1">
+          <span>02</span><strong>Engineering Approach</strong>
+        </button>
+        <button class="portfolio-tab" id="tab-profile" type="button" role="tab" aria-selected="false" aria-controls="profile" data-tab-target="profile" tabindex="-1">
+          <span>03</span><strong>Profile &amp; Skills</strong>
+        </button>
+      </div>
+    </section>
+
+    <section class="work section-shell tab-panel" id="work" role="tabpanel" aria-labelledby="tab-work" tabindex="0" data-tab-panel>
+      <header class="section-heading">
+        <div><p class="section-index">01 / SERVER PROJECTS</p><h2>Domain to Operation</h2></div>
+        <p>Spring Boot 기반 Domain·Data·REST API 설계부터 외부 서비스 Orchestration과 Cloud 배포까지 연결한 프로젝트 경험입니다.</p>
+      </header>
+      <div class="filter-bar" role="group" aria-label="프로젝트 필터">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>00</span></button>
+        <button class="filter-button" type="button" data-filter="backend" aria-pressed="false">Backend <span>00</span></button>
+        <button class="filter-button" type="button" data-filter="platform" aria-pressed="false">Platform &amp; AI <span>00</span></button>
+      </div>
+      <div class="project-grid" id="project-grid" aria-live="polite">
+        <noscript><p>프로젝트를 보려면 JavaScript를 활성화하거나 <a href="../projects/itinera.html">Itinera 상세 페이지</a>를 확인해 주세요.</p></noscript>
+      </div>
+    </section>
+
+    <section class="journey section-shell tab-panel" id="approach" role="tabpanel" aria-labelledby="tab-approach" tabindex="0" data-tab-panel>
+      <header class="section-heading">
+        <div><p class="section-index">02 / ENGINEERING APPROACH</p><h2>From Requirement to Operation</h2></div>
+        <p>요구사항을 Domain과 API 계약으로 구체화하고, 저장·외부 연동·배포 단계의 비용과 실패 지점까지 함께 고려합니다.</p>
+      </header>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="profile section-shell tab-panel" id="profile" role="tabpanel" aria-labelledby="tab-profile" tabindex="0" data-tab-panel>
+      <header class="section-heading">
+        <div><p class="section-index">03 / PROFILE &amp; SKILLS</p><h2>Server Developer</h2></div>
+      </header>
+
+      <div class="profile-intro commerce-profile-intro">
+        <h2>서비스 요구사항에 맞는 Domain을 설계하고 API로 구현합니다.</h2>
+        <p><strong>Java·Spring Boot 기반 REST API와 Domain·Data Model을 설계하고 외부 서비스를 Backend 흐름으로 연결해 왔습니다.</strong><br>
+        Itinera와 EMUDA에서 JPA·MySQL·DTO·예외 처리와 외부 API 연동을 담당하고, 반복 호출과 순차 처리에서 발생하는 지연·비용을 저장 구조와 조회 우선순위로 개선했습니다.<br>
+        AI 프로젝트에서는 Python Inference API와 Docker·AWS EKS·Azure AKS 환경까지 협업 범위를 확장하며 모델 결과가 실제 서비스에서 사용되는 접점을 설계했습니다.</p>
+      </div>
+
+      <section class="capabilities" aria-labelledby="capabilities-title">
+        <div class="capability-heading"><p class="section-index">CORE CAPABILITIES</p><h3 id="capabilities-title">Server engineering strengths</h3></div>
+        <div class="capability-grid commerce-capability-grid server-capability-grid">
+          <article><span class="capability-label"><span class="capability-number">01 /</span><span class="capability-name">DOMAIN</span></span><h4>요구사항과 데이터 모델링</h4><p>Place·Trip·Diary·Music의 서비스 흐름을 JPA Entity와 관계형 Schema, 책임이 분명한 기능 경계로 표현합니다.</p><small>ITINERA · EMUDA</small></article>
+          <article><span class="capability-label"><span class="capability-number">02 /</span><span class="capability-name">CONTRACT</span></span><h4>계약이 분명한 REST API</h4><p>DTO·JSON·Endpoint와 HTTP 상태·실패 응답을 정의해 클라이언트와 서버 사이의 입력·출력 책임을 나눕니다.</p><small>ITINERA · EMUDA</small></article>
+          <article><span class="capability-label"><span class="capability-number">03 /</span><span class="capability-name">INTEGRATION</span></span><h4>외부 서비스 Orchestration</h4><p>Google Places·LLM·BERT·Spotify 응답을 검증·정규화·저장 단계로 연결하고 호출 순서와 조회 우선순위를 설계합니다.</p><small>ALL PROJECTS</small></article>
+          <article><span class="capability-label"><span class="capability-number">04 /</span><span class="capability-name">OPERATION</span></span><h4>비용과 실패를 고려한 구조</h4><p>DB-first 검색과 조건부 호출로 불필요한 비용을 줄이고 EC2·Docker·Kubernetes 배포와 Log 확인까지 연결합니다.</p><small>ITINERA · EMUDA · BURINAKE · CSAS</small></article>
+        </div>
+      </section>
+
+      <section class="technical-stack" aria-labelledby="technical-stack-title">
+        <div class="capability-heading"><p class="section-index">SKILLS &amp; TOOLS</p><h3 id="technical-stack-title">Technical Stack</h3></div>
+        <div class="stack-groups">
+          <article><h4>Languages</h4><p><span>Java</span><span>Python</span><span>SQL</span><span>JavaScript</span></p></article>
+          <article><h4>Backend</h4><p><span>Spring Boot</span><span>Spring MVC</span><span>Spring Data JPA</span><span>FastAPI</span><span>REST API</span></p></article>
+          <article><h4>Domain / API</h4><p><span>Domain Modeling</span><span>DTO</span><span>Entity Mapping</span><span>Exception Handling</span><span>HTTP Status</span></p></article>
+          <article><h4>Database / Search</h4><p><span>MySQL</span><span>PostgreSQL</span><span>Oracle</span><span>Elasticsearch</span><span>OpenSearch</span><span>Weaviate</span></p></article>
+          <article><h4>External Integration</h4><p><span>Google Places / Maps</span><span>OpenAI API</span><span>Gemini API</span><span>Spotify API</span><span>BERT API</span></p></article>
+          <article><h4>Cloud / Container</h4><p><span>AWS EC2 · ECR · EKS</span><span>Azure ACR · AKS</span><span>Docker</span><span>Kubernetes</span><span>Linux</span></p></article>
+          <article><h4>Tools</h4><p><span>Git · GitHub</span><span>Postman</span><span>IntelliJ IDEA</span><span>Jupyter Notebook</span></p></article>
+          <article><h4>AI Service Context</h4><p><span>PyTorch</span><span>Inference API</span><span>LLM / VLM Pipeline</span><span>Structured Output</span></p></article>
+        </div>
+      </section>
+
+      <div class="profile-records-heading"><p class="section-index">BACKGROUND</p><h3>Background &amp; Credentials</h3></div>
+      <div class="profile-layout">
+        <section class="profile-block profile-summary" aria-labelledby="summary-title">
+          <h3 id="summary-title">Profile</h3>
+          <dl class="profile-list">
+            <div><dt>Name</dt><dd>최세훈 <span>Choi Se Hoon</span></dd></div>
+            <div><dt>Role</dt><dd>Server Developer · Java / Spring Boot</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:csh000924@gmail.com">csh000924@gmail.com</a></dd></div>
+            <div><dt>GitHub</dt><dd><a href="https://github.com/csh0924" target="_blank" rel="noreferrer">github.com/csh0924 ↗</a></dd></div>
+          </dl>
+        </section>
+        <section class="profile-block" aria-labelledby="education-title">
+          <h3 id="education-title">Education</h3>
+          <article class="record"><p class="record-date">2020. 03. — 2026. 02.</p><div><h4>숭실대학교 소프트웨어학부<br>빅데이터 융합전공</h4><p>졸업유예</p></div></article>
+        </section>
+        <section class="profile-block" aria-labelledby="military-title">
+          <h3 id="military-title">Military Service</h3>
+          <article class="record"><p class="record-date">2022. 06. — 2024. 02.</p><div><h4>대한민국 해군 병장 만기 전역</h4><p>군필</p></div></article>
+        </section>
+        <section class="profile-block" aria-labelledby="certificate-title">
+          <h3 id="certificate-title">Certificates</h3>
+          <div class="record-list">
+            <article class="record"><p class="record-date">2025. 12.</p><div><h4>정보처리기사</h4><p>한국산업인력공단</p></div></article>
+            <article class="record"><p class="record-date">2026. 04.</p><div><h4>OCP DBA 19c</h4><p>Oracle Corp.</p></div></article>
+            <article class="record"><p class="record-date">2026. 07.</p><div><h4>빅데이터분석기사</h4><p>한국데이터산업진흥원</p></div></article>
+          </div>
+        </section>
+        <section class="profile-block profile-language" aria-labelledby="language-title">
+          <h3 id="language-title">Language</h3>
+          <div class="compact-record-list"><div class="compact-record"><strong>TOEIC</strong><span>820</span></div><div class="compact-record"><strong>JLPT</strong><span>N4</span></div></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-intro"><p class="footer-label">Contact</p><h2>Let's build reliable services.</h2></div>
+    <div class="footer-links">
+      <a href="https://github.com/csh0924" target="_blank" rel="noreferrer"><span class="contact-label">GitHub</span><span class="contact-value">github.com/csh0924</span><span aria-hidden="true">↗</span></a>
+      <a href="mailto:csh000924@gmail.com"><span class="contact-label">Email</span><span class="contact-value">csh000924@gmail.com</span><span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="footer-meta"><p class="copyright">© <span id="year">2026</span> Choi Se Hoon · Server Developer Portfolio</p></div>
+  </footer>
+  <button class="floating-top" type="button" aria-label="맨 위로 이동" title="맨 위로 이동">TOP ↑</button>
+</body>
+</html>

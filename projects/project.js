@@ -24,6 +24,17 @@ if (source === "commerce") {
     wordmark.href = "../ml-backend/index.html";
     wordmark.innerHTML = '최세훈 <span>/ ML Backend Portfolio</span>';
   }
+} else if (source === "server") {
+  const backLink = document.querySelector(".back-link");
+  const wordmark = document.querySelector(".project-header .wordmark");
+  if (backLink) {
+    backLink.href = "../server/index.html#work";
+    backLink.innerHTML = '<span aria-hidden="true">←</span> Server projects';
+  }
+  if (wordmark) {
+    wordmark.href = "../server/index.html";
+    wordmark.innerHTML = '최세훈 <span>/ Server Developer Portfolio</span>';
+  }
 }
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
