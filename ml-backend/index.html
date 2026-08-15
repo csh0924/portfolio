@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="딥러닝 모델의 데이터 전처리·학습·평가부터 추론 API와 Container Serving까지 연결하는 최세훈의 ML Backend 포트폴리오입니다.">
+  <meta name="theme-color" content="#f5f6f2">
+  <link rel="canonical" href="https://csh0924.github.io/portfolio/ml-backend/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="Choi Se Hoon ML Backend Portfolio">
+  <meta property="og:title" content="최세훈 | ML Backend Engineer">
+  <meta property="og:description" content="Deep Learning Modeling, Domain Evaluation, Inference API와 Container Serving 경험을 소개합니다.">
+  <meta property="og:url" content="https://csh0924.github.io/portfolio/ml-backend/">
+  <meta property="og:image" content="https://csh0924.github.io/portfolio/assets/projects/burinake/burinake-cover.png">
+  <meta property="og:image:alt" content="Burinake 화재 탐지 모델의 Object Detection 결과">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>최세훈 | ML Backend Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20260815-2">
+  <link rel="stylesheet" href="../commerce/commerce.css?v=20260815-2">
+  <link rel="stylesheet" href="./ml-backend.css?v=20260815-1">
+  <script src="./ml-backend.js?v=20260815-1" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "최세훈",
+    "alternateName": "Choi Se Hoon",
+    "url": "https://csh0924.github.io/portfolio/ml-backend/",
+    "email": "mailto:csh000924@gmail.com",
+    "sameAs": ["https://github.com/csh0924"],
+    "jobTitle": "ML Backend Engineer",
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "숭실대학교"},
+    "knowsAbout": [
+      "Deep Learning", "Model Evaluation", "Object Detection", "Semantic Segmentation",
+      "Inference API", "Model Serving", "Docker", "Kubernetes", "Spring Boot"
+    ]
+  }
+  </script>
+</head>
+<body class="commerce-page ml-backend-page">
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header commerce-header">
+    <div class="wordmark"><span>최세훈</span><small>ML Backend · Model Serving</small></div>
+  </header>
+
+  <main id="main">
+    <section class="hero commerce-hero ml-backend-hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span>ML BACKEND / 2026</span><span>OPEN TO OPPORTUNITIES</span></p>
+        <h1 id="hero-title">Train the Model.<br><em>Build the Service.</em></h1>
+        <div class="hero-summaries">
+          <div class="hero-summary-item">
+            <span class="hero-summary-label">DEEP LEARNING MODELING</span>
+            <p class="hero-intro">Dataset 전처리부터 모델 학습·Loss·Cascade·후처리까지<br>재현 가능한 Deep Learning Pipeline을 설계합니다.</p>
+          </div>
+          <div class="hero-summary-item">
+            <span class="hero-summary-label">DOMAIN-AWARE EVALUATION</span>
+            <p class="hero-path">탐지 도메인의 미탐 비용을 고려해 Recall을 핵심 지표로 두고,<br>Docker Latency와 함께 비교해 서비스 목적에 맞는 모델을 선택합니다.</p>
+          </div>
+          <div class="hero-summary-item">
+            <span class="hero-summary-label">INFERENCE &amp; SERVING</span>
+            <p class="hero-path">모델 Pipeline을 Inference API와 응답 계약으로 구조화하고,<br>Docker·Kubernetes 환경의 실제 서비스 흐름에 연결합니다.</p>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a class="inline-link" href="mailto:csh000924@gmail.com">Email ↗</a>
+          <a class="inline-link" href="https://github.com/csh0924" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual commerce-visual ml-serving-visual" aria-label="데이터와 모델 평가를 거쳐 추론 API와 Kubernetes 서비스로 연결되는 흐름">
+        <div class="visual-grid"></div>
+        <span class="focus-corner corner-a"></span><span class="focus-corner corner-b"></span>
+        <span class="focus-corner corner-c"></span><span class="focus-corner corner-d"></span>
+        <div class="scan-line"></div>
+        <div class="commerce-signal signal-text"><span>01</span><strong>MODEL</strong><small>PyTorch · Pipeline</small></div>
+        <div class="commerce-signal signal-image"><span>02</span><strong>EVALUATE</strong><small>Recall · Latency</small></div>
+        <div class="commerce-signal signal-data"><span>03</span><strong>INFERENCE</strong><small>API · Contract</small></div>
+        <div class="commerce-hub"><span>04 / SERVING</span><strong>CONTAINER</strong><small>Docker · Kubernetes</small></div>
+        <p class="visual-caption">MODEL → API → SERVICE <span>● DEPLOYED</span></p>
+      </div>
+    </section>
+
+    <section class="portfolio-tabbar" aria-label="ML Backend 포트폴리오 콘텐츠 선택">
+      <div class="portfolio-tabs" role="tablist" aria-label="포트폴리오 섹션">
+        <button class="portfolio-tab is-active" id="tab-work" type="button" role="tab" aria-selected="true" aria-controls="work" data-tab-target="work">
+          <span>01</span><strong>Projects</strong>
+        </button>
+        <button class="portfolio-tab" id="tab-approach" type="button" role="tab" aria-selected="false" aria-controls="approach" data-tab-target="approach" tabindex="-1">
+          <span>02</span><strong>Serving Approach</strong>
+        </button>
+        <button class="portfolio-tab" id="tab-profile" type="button" role="tab" aria-selected="false" aria-controls="profile" data-tab-target="profile" tabindex="-1">
+          <span>03</span><strong>Profile &amp; Skills</strong>
+        </button>
+      </div>
+    </section>
+
+    <section class="work section-shell tab-panel" id="work" role="tabpanel" aria-labelledby="tab-work" tabindex="0" data-tab-panel>
+      <header class="section-heading">
+        <div><p class="section-index">01 / PROJECTS</p><h2>Model to Service</h2></div>
+        <p>딥러닝 모델 개발부터 AI·외부 API 연동, Backend 구축과 Container Serving까지 이어지는 프로젝트 경험입니다.</p>
+      </header>
+      <div class="filter-bar" role="group" aria-label="프로젝트 필터">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>00</span></button>
+        <button class="filter-button" type="button" data-filter="modeling" aria-pressed="false">Model &amp; Eval <span>00</span></button>
+        <button class="filter-button" type="button" data-filter="serving" aria-pressed="false">Serving <span>00</span></button>
+      </div>
+      <div class="project-grid" id="project-grid" aria-live="polite">
+        <noscript><p>프로젝트를 보려면 JavaScript를 활성화하거나 <a href="../projects/burinake.html">Burinake 상세 페이지</a>를 확인해 주세요.</p></noscript>
+      </div>
+    </section>
+
+    <section class="journey section-shell tab-panel" id="approach" role="tabpanel" aria-labelledby="tab-approach" tabindex="0" data-tab-panel>
+      <header class="section-heading">
+        <div><p class="section-index">02 / SERVING APPROACH</p><h2>From Dataset to Deployment</h2></div>
+        <p>모델 점수 하나로 끝내지 않고 도메인 평가, API 계약, Container 배포까지 이어지는 ML Service Workflow를 설계해 왔습니다.</p>
+      </header>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="profile section-shell tab-panel" id="profile" role="tabpanel" aria-labelledby="tab-profile" tabindex="0" data-tab-panel>
+      <header class="section-heading">
+        <div><p class="section-index">03 / PROFILE &amp; SKILLS</p><h2>ML Backend Engineer</h2></div>
+      </header>
+
+      <div class="profile-intro commerce-profile-intro">
+        <h2>딥러닝 모델을 서비스까지 안정적으로 연결합니다.</h2>
+        <p><strong>Python·PyTorch 기반 딥러닝 모델의 데이터 전처리·학습·평가부터 추론 API와 Container Serving까지 연결해 왔습니다.</strong><br>
+        Burinake에서 여러 Object Detection 모델을 학습하고 Recall과 Latency로 비교했으며, CSAS에서 Logit Hint·Custom Loss·Docker·AWS EKS를 하나의 Pipeline으로 연결했습니다.<br>
+        바른글씨: 바람에서는 합성 Dataset부터 FPN 학습·기하학적 후처리·Python 분석 서버까지 총 14단계의 AI Pipeline을 설계했습니다.</p>
+      </div>
+
+      <section class="capabilities" aria-labelledby="capabilities-title">
+        <div class="capability-heading"><p class="section-index">CORE CAPABILITIES</p><h3 id="capabilities-title">ML Backend strengths</h3></div>
+        <div class="capability-grid commerce-capability-grid ml-capability-grid">
+          <article><span class="capability-label"><span class="capability-number">01 /</span><span class="capability-name">MODELING</span></span><h4>딥러닝 Pipeline 설계</h4><p>Pre-trained Model에 Custom Loss·Cascade·기하학적 후처리를 결합합니다.</p><small>BURINAKE · CSAS · 바람</small></article>
+          <article><span class="capability-label"><span class="capability-number">02 /</span><span class="capability-name">EVALUATION</span></span><h4>도메인 기반 성능 평가</h4><p>미탐 비용을 고려한 Recall과 Docker Latency를 함께 비교해 모델을 선택합니다.</p><small>BURINAKE</small></article>
+          <article><span class="capability-label"><span class="capability-number">03 /</span><span class="capability-name">INFERENCE</span></span><h4>추론 API·응답 계약</h4><p>모델 입출력을 Backend가 사용할 수 있는 Endpoint와 구조화된 응답으로 제공합니다.</p><small>ALL PROJECTS</small></article>
+          <article><span class="capability-label"><span class="capability-number">04 /</span><span class="capability-name">SERVING</span></span><h4>Container Model Serving</h4><p>AI 서버를 Docker 이미지로 구성하고 AWS·Azure Kubernetes 환경에 연결합니다.</p><small>BURINAKE · CSAS</small></article>
+        </div>
+      </section>
+
+      <section class="technical-stack" aria-labelledby="technical-stack-title">
+        <div class="capability-heading"><p class="section-index">SKILLS &amp; TOOLS</p><h3 id="technical-stack-title">Technical Stack</h3></div>
+        <div class="stack-groups">
+          <article><h4>Languages</h4><p><span>Python</span><span>Java</span><span>SQL</span></p></article>
+          <article><h4>Serving / Backend</h4><p><span>FastAPI</span><span>Spring Boot</span><span>REST API</span><span>Spring Data JPA</span></p></article>
+          <article><h4>ML Framework</h4><p><span>PyTorch</span><span>Ultralytics</span><span>OpenCV</span><span>Scikit-learn</span><span>TensorFlow</span></p></article>
+          <article><h4>Models</h4><p><span>YOLOv11/v12</span><span>DETR</span><span>EfficientNet</span><span>SegFormer</span><span>FPN</span><span>CRAFT</span></p></article>
+          <article><h4>Evaluation</h4><p><span>Recall</span><span>Precision</span><span>F1</span><span>mAP</span><span>IoU</span><span>Latency</span></p></article>
+          <article><h4>Cloud / Container</h4><p><span>Docker</span><span>Kubernetes</span><span>AWS ECR · EKS</span><span>Azure ACR · AKS</span><span>AWS EC2</span></p></article>
+          <article><h4>Data</h4><p><span>MySQL</span><span>PostgreSQL</span><span>OpenSearch</span><span>Elasticsearch</span><span>Weaviate</span><span>S3</span></p></article>
+          <article><h4>AI Integration</h4><p><span>OpenAI API</span><span>Gemini API</span><span>Azure AI Foundry</span><span>VLM</span><span>Structured Output</span></p></article>
+        </div>
+      </section>
+
+      <div class="profile-records-heading"><p class="section-index">BACKGROUND</p><h3>Background &amp; Credentials</h3></div>
+      <div class="profile-layout">
+        <section class="profile-block profile-summary" aria-labelledby="summary-title">
+          <h3 id="summary-title">Profile</h3>
+          <dl class="profile-list">
+            <div><dt>Name</dt><dd>최세훈 <span>Choi Se Hoon</span></dd></div>
+            <div><dt>Role</dt><dd>ML Backend Engineer</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:csh000924@gmail.com">csh000924@gmail.com</a></dd></div>
+            <div><dt>GitHub</dt><dd><a href="https://github.com/csh0924" target="_blank" rel="noreferrer">github.com/csh0924 ↗</a></dd></div>
+          </dl>
+        </section>
+        <section class="profile-block" aria-labelledby="education-title">
+          <h3 id="education-title">Education</h3>
+          <article class="record"><p class="record-date">2020. 03. — 2026. 02.</p><div><h4>숭실대학교 소프트웨어학부<br>빅데이터 융합전공</h4><p>졸업</p></div></article>
+        </section>
+        <section class="profile-block" aria-labelledby="military-title">
+          <h3 id="military-title">Military Service</h3>
+          <article class="record"><p class="record-date">2022. 06. — 2024. 02.</p><div><h4>대한민국 해군 병장 만기 전역</h4><p>군필</p></div></article>
+        </section>
+        <section class="profile-block" aria-labelledby="certificate-title">
+          <h3 id="certificate-title">Certificates</h3>
+          <div class="record-list">
+            <article class="record"><p class="record-date">2025. 12.</p><div><h4>정보처리기사</h4><p>한국산업인력공단</p></div></article>
+            <article class="record"><p class="record-date">2026. 04.</p><div><h4>OCP DBA 19c</h4><p>Oracle Corp.</p></div></article>
+            <article class="record"><p class="record-date">2026. 07.</p><div><h4>빅데이터분석기사</h4><p>한국데이터산업진흥원</p></div></article>
+          </div>
+        </section>
+        <section class="profile-block profile-language" aria-labelledby="language-title">
+          <h3 id="language-title">Language</h3>
+          <div class="compact-record-list"><div class="compact-record"><strong>TOEIC</strong><span>820</span></div><div class="compact-record"><strong>JLPT</strong><span>N4</span></div></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-intro"><p class="footer-label">Contact</p><h2>Let's build reliable ML services.</h2></div>
+    <div class="footer-links">
+      <a href="https://github.com/csh0924" target="_blank" rel="noreferrer"><span class="contact-label">GitHub</span><span class="contact-value">github.com/csh0924</span><span aria-hidden="true">↗</span></a>
+      <a href="mailto:csh000924@gmail.com"><span class="contact-label">Email</span><span class="contact-value">csh000924@gmail.com</span><span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="footer-meta"><p class="copyright">© <span id="year">2026</span> Choi Se Hoon · ML Backend Portfolio</p></div>
+  </footer>
+  <button class="floating-top" type="button" aria-label="맨 위로 이동" title="맨 위로 이동">TOP ↑</button>
+</body>
+</html>

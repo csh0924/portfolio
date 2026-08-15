@@ -13,6 +13,17 @@ if (source === "commerce") {
     wordmark.href = "../commerce/index.html";
     wordmark.innerHTML = '최세훈 <span>/ Commerce AI Portfolio</span>';
   }
+} else if (source === "ml-backend") {
+  const backLink = document.querySelector(".back-link");
+  const wordmark = document.querySelector(".project-header .wordmark");
+  if (backLink) {
+    backLink.href = "../ml-backend/index.html#work";
+    backLink.innerHTML = '<span aria-hidden="true">←</span> ML Backend projects';
+  }
+  if (wordmark) {
+    wordmark.href = "../ml-backend/index.html";
+    wordmark.innerHTML = '최세훈 <span>/ ML Backend Portfolio</span>';
+  }
 }
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");

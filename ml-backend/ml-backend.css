@@ -1,0 +1,189 @@
+.ml-backend-page {
+  --ml-teal: #16877f;
+  --ml-indigo: #3449c9;
+  --commerce-green: var(--ml-teal);
+  --commerce-violet: var(--ml-indigo);
+}
+
+.ml-backend-hero h1 {
+  max-width: 850px;
+}
+
+.ml-serving-visual::before {
+  width: 58%;
+  top: 16%;
+  right: -10%;
+  background: linear-gradient(145deg, var(--blue), var(--ml-indigo));
+}
+
+.ml-serving-visual::after {
+  width: 47%;
+  left: 24%;
+  bottom: 12%;
+  border-color: rgba(119, 221, 209, .8);
+}
+
+.ml-serving-visual .commerce-hub {
+  top: 43%;
+  right: 9%;
+  border-color: rgba(119, 221, 209, .85);
+  background: rgba(12, 29, 48, .82);
+}
+
+.ml-backend-page .portfolio-tab.is-active span {
+  color: var(--cyan);
+}
+
+.ml-backend-page .filter-button[data-filter="modeling"].is-active {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.ml-backend-page .filter-button[data-filter="serving"].is-active {
+  background: var(--ml-teal);
+  border-color: var(--ml-teal);
+}
+
+.ml-backend-page .project-card[data-category="modeling"] {
+  border-left-color: var(--blue);
+}
+
+.ml-backend-page .project-card[data-category="serving"] {
+  border-left-color: var(--ml-teal);
+}
+
+.ml-backend-page .project-image.modeling {
+  background-color: #111d39;
+}
+
+.ml-backend-page .project-image.serving {
+  background-color: #163d41;
+}
+
+.ml-backend-page .project-card[data-project="ml-baram"] .project-image img,
+.ml-backend-page .project-card[data-project="ml-emuda"] .project-image img {
+  object-fit: contain;
+}
+
+.ml-backend-page .project-heading h3,
+.ml-backend-page .project-heading h3 a,
+.ml-backend-page .project-role strong {
+  min-width: 0;
+}
+
+.ml-backend-page .project-info h3 strong,
+.ml-backend-page .project-role strong,
+.ml-backend-page .commerce-focus {
+  overflow-wrap: anywhere;
+}
+
+.ml-backend-page .project-role > span {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.ml-backend-page .timeline-row.serving .timeline-dot {
+  background: var(--ml-teal);
+  box-shadow: 0 0 0 1px var(--ml-teal);
+}
+
+.ml-backend-page .timeline-row.serving .timeline-detail small {
+  color: var(--ml-teal);
+}
+
+.ml-backend-page .timeline-detail {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 220px);
+}
+
+.ml-backend-page .timeline-detail > .evolution-reference {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ml-backend-page .commerce-profile-intro p {
+  max-width: 1200px;
+}
+
+.ml-backend-page .commerce-profile-intro p strong {
+  color: var(--ink);
+}
+
+.ml-capability-grid article {
+  grid-template-columns: minmax(145px, .52fr) minmax(210px, .82fr) minmax(380px, 1.7fr) minmax(210px, 240px);
+}
+
+.ml-backend-page .profile-block {
+  border-bottom: 1px solid var(--line);
+}
+
+.ml-backend-page .profile-block:last-child {
+  border-bottom: 0;
+}
+
+@media (max-width: 1100px) {
+  .ml-capability-grid article {
+    grid-template-columns: 150px minmax(0, 1fr);
+  }
+
+  .ml-capability-grid p,
+  .ml-capability-grid small {
+    grid-column: 2;
+    text-align: left;
+  }
+}
+
+@media (max-width: 680px) {
+  .ml-backend-page main,
+  .ml-backend-page .tab-panel,
+  .ml-backend-page .project-grid,
+  .ml-backend-page .project-card,
+  .ml-backend-page .project-info {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .ml-backend-hero h1 {
+    font-size: clamp(1.95rem, 9vw, 2.4rem);
+  }
+
+  .ml-backend-page .filter-button {
+    font-size: .8rem;
+  }
+
+  .ml-backend-page .project-heading h3 {
+    min-width: 0;
+  }
+
+  .ml-backend-page .project-info h3 strong {
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .ml-backend-page .project-role {
+    grid-template-columns: 56px minmax(0, 1fr);
+  }
+
+  .ml-backend-page .project-role strong {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .ml-backend-page .timeline-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .ml-backend-page footer h2 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .ml-capability-grid article {
+    grid-template-columns: 1fr;
+  }
+
+  .ml-capability-grid p,
+  .ml-capability-grid small {
+    grid-column: auto;
+  }
+}

@@ -4,8 +4,7 @@
 }
 
 .commerce-header {
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 28px;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .portfolio-switch {
@@ -239,8 +238,7 @@
   }
 
   .commerce-header {
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 12px;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .commerce-header .wordmark { min-width: 0; }
