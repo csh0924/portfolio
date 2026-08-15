@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
-  <title id="title">Emuda System Architecture</title>
+  <title id="title">EMUDA System Architecture</title>
   <desc id="desc">iOS WebView, Spring Boot 서버, 데이터베이스, BERT 서버, ChatGPT와 Spotify API 및 배포 환경의 관계</desc>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">

@@ -5,7 +5,7 @@ const projects = [
     title: "Burinake",
     cardTitle: "YOLO · VLM 기반 화재 탐지 · 관제 지원 서비스",
     focus: "Multimodal · Conditional Cascade · Structured Decision",
-    summary: "화재·연기 이미지 64,369장으로 YOLOv11·YOLOv12·DETR을 학습하고 탐지 지표와 Docker Latency를 비교해 YOLOv12를 선택했습니다.<br>YOLO가 실시간 후보를 탐지하고 상황 변화가 확인된 경우에만 VLM이 연속 프레임과 CCTV Metadata를 분석하도록 설계했습니다.",
+    summary: "화재·연기 이미지 64,369장으로 YOLOv11·YOLOv12·DETR을 학습하고 탐지 지표와 Docker Latency를 비교해 YOLOv12를 선택했습니다.<br>YOLO가 준실시간으로 후보를 탐지하고 상황 변화가 확인된 경우에만 VLM이 연속 프레임과 CCTV Metadata를 분석하도록 설계했습니다.",
     role: "Team Leader · Detection Benchmark · VLM Pipeline · Inference API",
     tags: ["YOLOv12", "DETR", "VLM", "Prompt Engineering", "Structured Output", "Azure AKS"],
     period: "2026",
@@ -67,7 +67,7 @@ const projects = [
     period: "2024",
     link: "../projects/emuda.html?from=commerce",
     image: "../assets/projects/emuda/emuda-logo.jpg",
-    imageAlt: "Emuda Emotion Music Diary 로고",
+    imageAlt: "EMUDA Emotion Music Diary 로고",
   },
 ];
 

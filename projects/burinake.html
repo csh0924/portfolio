@@ -42,11 +42,11 @@
             <a href="https://csh0924.github.io/burinake-presentation-repository/" target="_blank" rel="noreferrer">Presentation ↗</a>
           </div>
         </div>
-        <p class="hero-summary">실시간 화재 안전 관제를 목표로, YOLO 기반 준실시간 후보 탐지와 필요한 순간에만 동작하는 VLM 맥락 분석을 결합한 AI 안전 관리 서비스.</p>
+        <p class="hero-summary">준실시간 화재 안전 관제를 목표로, YOLO 기반 준실시간 후보 탐지와 필요한 순간에만 동작하는 VLM 맥락 분석을 결합한 AI 안전 관리 서비스.</p>
       </div>
       <figure class="hero-image burinake-hero-image">
         <img loading="eager" decoding="async" fetchpriority="high" src="../assets/projects/burinake/burinake-cover.png" alt="실제 화재 영상에서 불과 연기를 탐지한 Burinake YOLO 결과">
-        <figcaption><span>REAL-WORLD DETECTION</span><span>FIRE · SMOKE · YOLOV12</span></figcaption>
+        <figcaption><span>REAL-WORLD DETECTION</span><span>FIRE · SMOKE · YOLOv12</span></figcaption>
       </figure>
     </section>
 
@@ -113,7 +113,7 @@
         <div class="benchmark-row" role="row"><strong role="cell">DETR</strong><span role="cell">.772</span><span role="cell">.625</span><span role="cell">.690</span><span role="cell">.301</span><span role="cell">520.5ms</span></div>
       </div>
       <div class="speed-comparison">
-        <figure class="media-frame media-light"><img loading="lazy" decoding="async" src="../assets/projects/burinake/burinake-yolov12-speed.png" alt="YOLOv12 Docker 추론 시간 로그"><figcaption><span>YOLOV12</span><span>AVG 43.97MS</span></figcaption></figure>
+        <figure class="media-frame media-light"><img loading="lazy" decoding="async" src="../assets/projects/burinake/burinake-yolov12-speed.png" alt="YOLOv12 Docker 추론 시간 로그"><figcaption><span>YOLOv12</span><span>AVG 43.97MS</span></figcaption></figure>
         <figure class="media-frame media-light"><img loading="lazy" decoding="async" src="../assets/projects/burinake/burinake-detr-speed.png" alt="DETR Docker 추론 시간 로그"><figcaption><span>DETR</span><span>AVG 520.5MS</span></figcaption></figure>
       </div>
     </section>
@@ -171,7 +171,7 @@
         <h2 id="review-title">Technical Review &amp; Significance</h2>
         <div>
           <p>기존 컴퓨터비전 프로젝트에서 직접 학습한 모델로 시각적 특징을 검출·분할했다면, Burinake에서는 VLM을 도입해 이미지의 주변 맥락과 시간적 변화까지 해석 범위를 확장했다.<br>그러나 VLM을 단순히 추가하는 데 그치지 않고, 기존 Detection 모델과 VLM이 가진 서로 다른 강점과 비용을 분석해 역할을 분리했다.</p>
-          <p>YOLOv12는 실시간 후보 탐지에 집중하고 VLM은 선별된 사건의 진위와 위험도를 해석한다.<br>빠르지만 맥락이 제한적인 기존 딥러닝 모델과, 풍부한 상황 이해가 가능하지만 느리고 비용이 큰 VLM을 조건부 Cascade로 결합함으로써 최신 모델이 기존 모델을 대체하는 것이 아니라 상호 보완할 수 있음을 확인했다.</p>
+          <p>YOLOv12는 준실시간 후보 탐지에 집중하고 VLM은 선별된 사건의 진위와 위험도를 해석한다.<br>빠르지만 맥락이 제한적인 기존 딥러닝 모델과, 풍부한 상황 이해가 가능하지만 느리고 비용이 큰 VLM을 조건부 Cascade로 결합함으로써 최신 모델이 기존 모델을 대체하는 것이 아니라 상호 보완할 수 있음을 확인했다.</p>
           <p>동일 CCTV의 반복 탐지를 Issue로 병합하고 상황 악화 시에만 VLM을 재호출하는 정책까지 포함하며, 모델 정확도뿐 아니라 Latency, 처리 비용과 알림 품질을 함께 고려하는 AI 서비스 설계 경험을 확보했다.</p>
           <p>현재는 테스트 이미지 기반 데모이며, 실제 CCTV 스트림과 소방 신고 시스템은 연결되지 않았다.<br>운영 단계에서는 동시 요청에서의 VLM 처리량·비용 측정, 실제 현장 데이터 평가와 화재 도메인에 특화된 VLM 검증이 필요하다.</p>
         </div>

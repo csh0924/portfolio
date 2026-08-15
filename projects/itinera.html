@@ -96,7 +96,7 @@
     </section>
 
     <section class="flow page-shell" aria-labelledby="recommendation-title">
-      <div class="section-heading"><p class="section-label">03 / RECOMMENDATION FLOW</p><div><h2 id="recommendation-title">DB 우선 검색과 필요한 순간의 데이터 확장</h2><p>앞선 전체 서비스 흐름 중 장소 추천을 위한 검색·수집·저장 과정을 백엔드 관점에서 분리했다.<br>추천은 학습형 모델이 아니라 사용자 취향 태그를 Elasticsearch 쿼리로 변환하는 검색 기반 방식이며, Gemini는 신규 장소의 리뷰와 설명에 제한된 분위기 태그를 부여한다.</p></div></div>
+      <div class="section-heading"><p class="section-label">03 / RECOMMENDATION FLOW</p><div><h2 id="recommendation-title">DB 우선 검색과 필요한 순간의 데이터 확장</h2><p>장소 추천 과정의 검색·수집·저장 책임을 분리해 Backend Pipeline으로 설계했다.<br>추천은 학습형 모델이 아니라 사용자 취향 태그를 Elasticsearch 쿼리로 변환하는 검색 기반 방식이며, Gemini는 신규 장소의 리뷰와 설명에 제한된 분위기 태그를 부여한다.</p></div></div>
       <figure class="media-frame media-light itinera-flow-frame">
         <img loading="lazy" decoding="async" src="../assets/projects/itinera/itinera-recommendation-flow.png" alt="사용자 취향 입력부터 DB 검색, Google Places 조회, LLM 태그 분석과 재검색으로 이어지는 추천 흐름">
         <figcaption><span>DATA EXPANSION LOOP</span><span>SEARCH → FETCH → TAG → STORE → RE-SEARCH</span></figcaption>

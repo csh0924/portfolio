@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
-  <title id="title">Emuda Diary-to-Playlist Service Flow</title>
+  <title id="title">EMUDA Diary-to-Playlist Service Flow</title>
   <desc id="desc">사용자 일기 입력부터 BERT 감정 분석, ChatGPT 음악 추천, Spotify 조회와 저장까지 이어지는 처리 흐름</desc>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">

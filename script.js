@@ -4,7 +4,7 @@ const projects = [
     order: "01",
     category: "backend",
     type: "Backend",
-    title: "Emuda",
+    title: "EMUDA",
     cardTitle: "감정 일기 분석 · 음악 추천 서비스",
     summary: "감정 일기를 BERT로 분석하고 ChatGPT·Spotify를 연결해 사용자 취향과 감정에 맞는 음악을 추천하는 서비스입니다.",
     tags: ["Spring Boot", "MySQL", "BERT API", "ChatGPT API", "AWS EC2"],
@@ -14,7 +14,7 @@ const projects = [
     link: "./projects/emuda.html",
     repository: "https://github.com/SSU-RETURN",
     image: "./assets/projects/emuda/emuda-logo.jpg",
-    imageAlt: "Emuda Emotion Music Diary 로고",
+    imageAlt: "EMUDA Emotion Music Diary 로고",
     featuredRank: 5,
   },
   {
@@ -101,7 +101,7 @@ const tagDescriptions = Object.freeze({
   VLM: "이미지와 텍스트를 함께 이해해 장면의 의미와 맥락을 분석하는 멀티모달 AI 모델입니다.",
   EfficientNet: "모델의 Depth, Width, Resolution을 밸런스있게 확장한 이미지 분류 모델입니다.",
   SegFormer: "이미지의 각 픽셀이 무엇인지 구분하는 Semantic Segmentation을 Transformer로 구현한 모델입니다.",
-  CRAFT: "NAVER CLAVA에서 개발한 Text Detection 모델로 한글 Text Detection에 적합합니다.",
+  CRAFT: "NAVER CLOVA에서 개발한 Text Detection 모델로 한글 Text Detection에 적합합니다.",
   FPN: "서로 다른 해상도의 특징을 결합해 크기가 다양한 대상을 분석하는 신경망 구조입니다.",
   Elasticsearch: "빅데이터 처리에 적합한 오픈소스 분산 검색 엔진입니다.",
 });
