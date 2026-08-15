@@ -84,8 +84,8 @@
       <div class="contribution-grid">
         <article><span>01</span><h3>팀 리딩과 Pipeline 설계</h3><p>프로젝트 기획과 일정을 관리하고, YOLO 후보 탐지와 조건부 VLM 분석으로 이어지는 전체 AI Pipeline 설계.</p></article>
         <article><span>02</span><h3>데이터 통합과 전처리</h3><p>서로 다른 Fire·Smoke 클래스 인덱스를 통일해 64,369장 규모의 데이터셋을 구성하고, 저조도·저채도 CCTV 환경을 반영한 변환 적용.</p></article>
-        <article><span>03</span><h3>Detection Benchmark</h3><p>YOLOv11·YOLOv12·DETR의 Precision, Recall, mAP와 Docker 환경 Latency를 비교하고 서비스 목적에 맞는 YOLOv12 선정.</p></article>
-        <article><span>04</span><h3>VLM Prompt &amp; Output</h3><p>연속 프레임, Detection 결과와 CCTV Metadata를 해석해 위험도·근거·신고 문구를 JSON으로 반환하는 Prompt와 출력 계약 설계.</p></article>
+        <article><span>03</span><h3>Detection Benchmark</h3><p>화재·연기 Object Detection을 위해 YOLOv11·YOLOv12·DETR을 각각 학습한 뒤 Precision, Recall, mAP와 Docker 환경 Latency를 비교해 YOLOv12 선정.</p></article>
+        <article><span>04</span><h3>VLM Prompt &amp; Output</h3><p>VLM에 Prompt Engineering을 적용해 연속 프레임, Detection 결과와 CCTV Metadata를 분석하고 위험도·근거·신고 문구를 구조화된 JSON으로 반환하는 출력 계약 설계.</p></article>
         <article><span>05</span><h3>Inference Server 연동</h3><p>Object Detection 추론 API를 구현하고, 백엔드·클라우드 담당 팀원과 협업해 Azure 기반 서비스 흐름에 통합.</p></article>
       </div>
     </section>

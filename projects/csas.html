@@ -114,7 +114,7 @@
     </section>
 
     <section class="flow page-shell" aria-labelledby="cascade-title">
-      <div class="section-heading"><p class="section-label">04 / CASCADE DESIGN</p><div><h2 id="cascade-title">분류 확률을 Segmentation의 Hint로</h2><p>가장 높은 하나의 클래스로 확정하지 않고, 클래스별 독립 Sigmoid Score를 유지한 Hint Vector를 후단 모델에 전달했다.</p></div></div>
+      <div class="section-heading"><p class="section-label">04 / CASCADE DESIGN</p><div><h2 id="cascade-title">분류 확률을 Segmentation의 Hint로</h2><p>Classification Logit을 단순 판정 결과가 아닌 이미지 수준의 전역 의미 정보로 활용했다.<br>가장 높은 하나의 클래스로 확정하지 않고, 클래스별 독립 Sigmoid Score를 유지한 Hint Vector를 후단 모델에 전달했다.</p></div></div>
       <figure class="media-frame media-light csas-logit-frame">
         <img loading="lazy" decoding="async" src="../assets/projects/csas/csas-logit-hint.png" alt="여러 결함 클래스의 가능성을 나타내는 실제 Classification Logit Hint 그래프">
         <figcaption><span>ACTUAL HINT VECTOR</span><span>Raw logits → Sigmoid scores → SegFormer</span></figcaption>

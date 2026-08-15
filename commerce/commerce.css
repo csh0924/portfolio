@@ -1,0 +1,283 @@
+.commerce-page {
+  --commerce-green: #277c75;
+  --commerce-violet: #7357ff;
+}
+
+.commerce-header {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 28px;
+}
+
+.portfolio-switch {
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-soft);
+  font: 500 1rem/1.4 var(--mono);
+}
+
+.portfolio-switch:hover {
+  color: var(--blue);
+  border-color: var(--blue);
+}
+
+.portfolio-switch-short { display: none; }
+
+.commerce-hero {
+  grid-template-columns: minmax(0, 1.08fr) minmax(390px, .92fr);
+}
+
+.commerce-hero h1 {
+  max-width: 820px;
+}
+
+.commerce-visual::before {
+  width: 61%;
+  top: 20%;
+  right: -18%;
+  background: linear-gradient(135deg, var(--blue), var(--commerce-violet));
+}
+
+.commerce-visual::after {
+  width: 49%;
+  left: 25%;
+  bottom: 11%;
+}
+
+.commerce-signal,
+.commerce-hub {
+  position: absolute;
+  z-index: 4;
+  display: grid;
+  font-family: var(--mono);
+}
+
+.commerce-signal span,
+.commerce-hub span {
+  color: var(--cyan);
+  font-size: 1rem;
+  letter-spacing: .08em;
+}
+
+.commerce-signal strong,
+.commerce-hub strong {
+  margin-top: 4px;
+  font-size: clamp(1.05rem, 1.35vw, 1.35rem);
+  letter-spacing: .08em;
+}
+
+.commerce-signal small,
+.commerce-hub small {
+  margin-top: 4px;
+  color: rgba(255,255,255,.56);
+  font-size: .9rem;
+}
+
+.signal-text { top: 18%; left: 14%; }
+.signal-image { top: 43%; left: 14%; }
+.signal-data { top: 68%; left: 14%; }
+
+.commerce-hub {
+  right: 12%;
+  top: 45%;
+  padding: 24px;
+  border: 1px solid rgba(119,221,209,.72);
+  background: rgba(18,29,47,.72);
+  text-align: right;
+  backdrop-filter: blur(8px);
+}
+
+.commerce-hub::before,
+.commerce-hub::after {
+  position: absolute;
+  right: 100%;
+  width: 115px;
+  height: 1px;
+  content: "";
+  background: linear-gradient(90deg, transparent, rgba(119,221,209,.75));
+  transform-origin: right center;
+}
+
+.commerce-hub::before { top: 28%; transform: rotate(25deg); }
+.commerce-hub::after { bottom: 28%; transform: rotate(-25deg); }
+
+.commerce-page .portfolio-tab.is-active span {
+  color: var(--cyan);
+}
+
+.commerce-page .filter-button[data-filter="modeling"].is-active {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.commerce-page .filter-button[data-filter="integration"].is-active {
+  background: var(--commerce-green);
+  border-color: var(--commerce-green);
+}
+
+.commerce-page .project-card[data-category="modeling"] { border-left-color: var(--blue); }
+.commerce-page .project-card[data-category="integration"] { border-left-color: var(--commerce-green); }
+
+.commerce-page .project-image.modeling { background-color: #111d39; }
+.commerce-page .project-image.integration { background-color: #183b40; }
+
+.commerce-page .project-image.integration::before {
+  width: 54%;
+  aspect-ratio: 1.6;
+  top: 30%;
+  left: 23%;
+  transform: none;
+}
+
+.commerce-page .project-image.integration::after {
+  width: 6px;
+  height: 48%;
+  top: 26%;
+  left: 49%;
+  border-radius: 0;
+  background: var(--cyan);
+  filter: none;
+}
+
+.commerce-page .project-card[data-project="commerce-baram"] .project-image img,
+.commerce-page .project-card[data-project="commerce-emuda"] .project-image img {
+  object-fit: contain;
+}
+
+.commerce-page .project-heading h3,
+.commerce-page .project-heading h3 a,
+.commerce-page .project-role strong {
+  min-width: 0;
+}
+
+.commerce-page .project-info h3 strong,
+.commerce-page .project-role strong,
+.commerce-page .commerce-focus {
+  overflow-wrap: anywhere;
+}
+
+.commerce-page .project-role > span {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.commerce-focus {
+  margin: 2px 0 16px;
+  color: var(--blue);
+  font: 500 1rem/1.5 var(--mono);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.commerce-page .timeline-row.integration .timeline-dot {
+  background: var(--commerce-green);
+  box-shadow: 0 0 0 1px var(--commerce-green);
+}
+
+.commerce-page .timeline-row.integration .timeline-detail small {
+  color: var(--commerce-green);
+}
+
+.commerce-page .timeline-detail {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 220px);
+}
+
+.commerce-page .timeline-detail > .evolution-reference {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.commerce-profile-intro h2 {
+  white-space: normal;
+}
+
+.commerce-profile-intro p {
+  max-width: 1180px;
+}
+
+.commerce-profile-intro p strong {
+  color: var(--ink);
+}
+
+.commerce-capability-grid article {
+  grid-template-columns: minmax(145px, .52fr) minmax(210px, .82fr) minmax(380px, 1.7fr) minmax(220px, 250px);
+}
+
+.commerce-page .profile-block {
+  border-bottom: 1px solid var(--line);
+}
+
+.commerce-page .profile-block:last-child {
+  border-bottom: 0;
+}
+
+@media (max-width: 1100px) {
+  .commerce-capability-grid article {
+    grid-template-columns: 150px minmax(0, 1fr);
+  }
+
+  .commerce-capability-grid p,
+  .commerce-capability-grid small {
+    grid-column: 2;
+    text-align: left;
+  }
+}
+
+@media (max-width: 960px) {
+  .commerce-hero { grid-template-columns: 1fr; }
+  .commerce-visual { width: min(640px, 100%); }
+}
+
+@media (max-width: 680px) {
+  .commerce-page main,
+  .commerce-page .tab-panel,
+  .commerce-page .project-grid,
+  .commerce-page .project-card,
+  .commerce-page .project-info {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .commerce-header {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+  }
+
+  .commerce-header .wordmark { min-width: 0; }
+
+  .portfolio-switch {
+    max-width: none;
+    border-bottom: 0;
+    font-size: .72rem;
+    line-height: 1.3;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .portfolio-switch-full { display: none; }
+  .portfolio-switch-short { display: inline; }
+
+  .commerce-hero h1 { font-size: clamp(1.95rem, 9vw, 2.4rem); }
+  .commerce-hub { right: 8%; padding: 16px; }
+  .commerce-hub::before, .commerce-hub::after { width: 70px; }
+  .commerce-signal span, .commerce-hub span { font-size: .7rem; }
+  .commerce-signal strong, .commerce-hub strong { font-size: .92rem; }
+  .commerce-signal small, .commerce-hub small { font-size: .67rem; }
+  .commerce-focus { margin-bottom: 12px; font-size: .8rem; }
+
+  .commerce-page .project-heading h3 { min-width: 0; }
+  .commerce-page .project-info h3 strong { overflow-wrap: break-word; word-break: keep-all; }
+  .commerce-page .project-role { grid-template-columns: 56px minmax(0, 1fr); }
+  .commerce-page .project-role strong { overflow-wrap: anywhere; word-break: break-word; }
+  .commerce-page footer h2 { max-width: 100%; overflow-wrap: anywhere; }
+  .commerce-page .timeline-detail { grid-template-columns: 1fr; }
+
+  .commerce-capability-grid article {
+    grid-template-columns: 1fr;
+  }
+
+  .commerce-capability-grid p,
+  .commerce-capability-grid small {
+    grid-column: auto;
+  }
+}
