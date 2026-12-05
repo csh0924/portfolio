@@ -9,8 +9,10 @@ const projects = [
     summary: "감정 일기를 BERT로 분석하고 ChatGPT·Spotify를 연결해 사용자 취향과 감정에 맞는 음악을 추천하는 서비스입니다.",
     tags: ["Spring Boot", "MySQL", "BERT API", "ChatGPT API", "AWS EC2"],
     stage: "First Team Project",
-    period: "2024",
+    period: "2024.03 – 06",
+    team: "5인 팀",
     role: "Backend Development, AI Pipeline Integration",
+    metrics: ["BERT → ChatGPT → Spotify 연동", "AWS EC2 배포"],
     link: "./projects/emuda.html",
     repository: "https://github.com/SSU-RETURN",
     image: "./assets/projects/emuda/emuda-logo.jpg",
@@ -27,8 +29,10 @@ const projects = [
     summary: "Google Places의 장소 정보와 리뷰 기반 취향 태그를 자체 데이터로 축적하고, 이를 기반으로 사용자가 여행지를 선택해 일정을 구성하는 맞춤형 여행 서비스입니다.",
     tags: ["Spring Boot", "MySQL", "Elasticsearch", "Google Places API", "LLM Tagging"],
     stage: "Data-backed Service",
-    period: "2025",
+    period: "2025.03 – 06",
+    team: "4인 팀",
     role: "Backend Development, Place & Trip Domain Design",
+    metrics: ["태그 반영률 92%", "태그 적합도 4.4 / 5"],
     link: "./projects/itinera.html",
     repository: "https://github.com/ssu-capstone-Itinera",
     image: "./assets/projects/itinera/itinera-cover.jpg",
@@ -45,8 +49,10 @@ const projects = [
     summary: "한글 손글씨를 문자와 자소 단위로 분석해 교정 피드백을 제공하는 컴퓨터비전 서비스입니다.<br> CRAFT·기하학적 후처리와 직접 학습한 FPN을 하나의 분석 Pipeline으로 구성했습니다.",
     tags: ["PyTorch", "CRAFT", "FPN", "OpenCV"],
     stage: "First AI Pipeline",
-    period: "2025",
+    period: "2025.09 – 12",
+    team: "3인 팀",
     role: "CV Pipeline Design, Dataset Engineering",
+    metrics: ["합성 데이터 51,138장 직접 구축", "자소 유형별 FPN 6개 학습"],
     link: "./projects/baram.html",
     repository: "https://github.com/csh0924/Baram_Handwritting_Analysis",
     image: "./assets/projects/baram/baram-segmentation-refinement.png",
@@ -63,8 +69,10 @@ const projects = [
     summary: "시설물 이미지에서 결함의 종류와 영역을 함께 판별하는 Cascade 컴퓨터비전 시스템입니다.<br> 불완전한 Label을 보완하기 위해 분류 Logit을 SegFormer의 Hint로 활용하고 Custom Loss를 설계했습니다.",
     tags: ["PyTorch", "EfficientNet", "SegFormer", "Custom Loss", "Docker", "AWS EKS"],
     stage: "Cascade Vision",
-    period: "2026",
+    period: "2026.05 – 06",
+    team: "5인 팀 · 팀장",
     role: "Team Leader, AI Pipeline Design",
+    metrics: ["Micro F1 0.90", "Micro Recall 0.92", "47만 장 데이터", "AWS EKS 배포"],
     link: "./projects/csas.html",
     repository: "https://github.com/YuYoungKwang/CSAS",
     image: "./assets/projects/csas/csas-cover-v2.png",
@@ -81,8 +89,10 @@ const projects = [
     summary: "주기적으로 전달되는 CCTV 이미지에서 화재·연기 후보를 빠르게 탐지하고 VLM으로 실제 위험 상황인지 재판단하는 AI 안전 관리 서비스입니다.<br> YOLO와 VLM을 조건부 Cascade로 연결해 정확도·지연·비용을 함께 고려했습니다.",
     tags: ["YOLOv12", "DETR", "VLM", "Azure AI Foundry", "Docker", "Azure AKS"],
     stage: "Multimodal Vision",
-    period: "2026",
+    period: "2026.06 – 07",
+    team: "5인 팀 · 팀장",
     role: "Team Leader, Object Detection & VLM Pipeline Design",
+    metrics: ["Recall 0.73", "추론 44 ms (DETR 대비 약 12배 빠름)", "Azure AKS 배포"],
     link: "./projects/burinake.html",
     repository: "https://github.com/heolyun/Burinake",
     image: "./assets/projects/burinake/burinake-cover.png",
@@ -130,10 +140,10 @@ function projectCard(project) {
       <div class="project-info">
         <div class="project-heading">
           <h3>${title}</h3>
-          <div class="project-meta"><span>${project.period}</span></div>
+          <div class="project-meta">${project.team ? `<span>${project.team}</span>` : ""}<span>${project.period}</span></div>
         </div>
         ${project.summary ? `<p>${project.summary}</p>` : ""}
-        ${project.metric ? `<span class="project-metric">${project.metric}</span>` : ""}
+        ${project.metrics?.length ? `<ul class="project-metrics" aria-label="주요 결과">${project.metrics.map((metric) => `<li>${metric}</li>`).join("")}</ul>` : ""}
         <div class="project-role"><span>ROLE</span><strong>${project.role}</strong></div>
         ${project.tags.length ? `<div class="project-tags">${project.tags.map(projectTag).join("")}</div>` : ""}
       </div>
@@ -144,7 +154,7 @@ function projectCard(project) {
 const evolutionStages = [
   {
     order: "01",
-    period: "FOUNDATION",
+    period: "2024.03 – 06",
     category: "backend",
     label: "BACKEND FOUNDATION",
     title: "API와 AI 출력을 서비스 흐름으로",
@@ -153,7 +163,7 @@ const evolutionStages = [
   },
   {
     order: "02",
-    period: "DATA SYSTEM",
+    period: "2025.03 – 06",
     category: "backend",
     label: "DATA-BACKED RECOMMENDATION",
     title: "외부 데이터를 축적 가능한 서비스 자산으로",
@@ -162,7 +172,7 @@ const evolutionStages = [
   },
   {
     order: "03",
-    period: "DEVELOPMENT",
+    period: "2025.09 – 12",
     category: "vision",
     label: "DEEP LEARNING DEVELOPMENT",
     title: "데이터와 학습 과정을 직접 구축",
@@ -171,7 +181,7 @@ const evolutionStages = [
   },
   {
     order: "04",
-    period: "VISION",
+    period: "2025.09 – 12",
     category: "vision",
     label: "COMPUTER VISION PIPELINE",
     title: "검출·분리·Segmentation·평가의 결합",
@@ -180,7 +190,7 @@ const evolutionStages = [
   },
   {
     order: "05",
-    period: "SERVING",
+    period: "2026.05 – 06",
     category: "vision",
     label: "CASCADE VISION & AI SERVING",
     title: "불완전한 데이터에서 운영 가능한 AI 시스템으로",
@@ -189,7 +199,7 @@ const evolutionStages = [
   },
   {
     order: "06",
-    period: "MULTIMODAL",
+    period: "2026.06 – 07",
     category: "vision",
     label: "DETECTION & VLM CASCADE",
     title: "시각적 탐지에서 맥락과 상황 이해로",
